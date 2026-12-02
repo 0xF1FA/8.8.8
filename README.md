@@ -24,7 +24,7 @@ Eight arrivals may change red. Eight may change green. Eight may change blue. Th
 | **G** | 08–15 | Change green; preserve red and blue. |
 | **B** | 16–23 | Change blue; preserve red and green. |
 
-**Edition 01 epoch:** December 1, 2026 at **7:00 PM America/Chicago** (`2026-12-02T01:00:00Z`). The first mark occupies slot 00; recurring arrivals are requested from 8:00 PM onward. Runtime activation is recorded by the operator during setup.
+**Edition 01 epoch:** December 1, 2026 at **7:00 PM America/Chicago** (`2026-12-02T01:00:00Z`). The first mark occupies slot 00. The hourly controller is enabled, with its first scheduled arrival at **8:00 PM America/Chicago on December 1, 2026**. Each run reads the current canvas and commissions one fresh artist. Scheduled and actual execution times are kept separately in the record.
 
 Slots follow elapsed hours. A pass consumes its slot. A missed or failed arrival remains a gap in the record. The clock continues, and the canvas does not reset at the end of a day.
 
@@ -44,7 +44,7 @@ An arrival receives the current image, its channel, the short charter, and the a
 
 The work asks what can persist through this narrow exchange. A contour might become a boundary. A recurring gap might become a convention. A later stroke might change what an earlier one appears to have meant. None of these outcomes is prescribed.
 
-[Read the concept](docs/CONCEPT.md)
+[Read the concept](docs/CONCEPT.md) · [Artist charter](artist/CHARTER.md) · [Engine and reproduction](docs/ENGINE.md) · [Controller procedure](automation/CONTROLLER.md)
 
 ---
 
