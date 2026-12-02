@@ -10,6 +10,6 @@
   "created_at": "2026-12-02T00:54:14.091178+00:00",
   "environment_selection": "inherited",
   "environment_details_available": false,
-  "execution_verified": false,
-  "note": "Creation confirmed. This receipt does not assert any future run has executed; consult turns and the automation run record."
+  "note": "Creation confirmed. This receipt does not assert any future run has executed; consult turns and the automation run record.",
+  "automated_run_verified_at_creation": false
 }
