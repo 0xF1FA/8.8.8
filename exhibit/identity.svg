@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" role="img" aria-labelledby="title desc">
+  <title id="title">8.8.8 — A continuous canvas</title>
+  <desc id="desc">Red, green, and blue eights on black. Eight hours per channel. One inherited image.</desc>
+  <rect width="1440" height="600" fill="#08090b"/>
+  <g fill="#9a9a9d" font-family="monospace" font-size="17" letter-spacing="3">
+    <text x="64" y="64">A CONTINUOUS CANVAS</text>
+    <text x="1376" y="64" text-anchor="end">ONE ARRIVAL / ONE HOUR</text>
+  </g>
+  <path d="M64 94H1376" stroke="#303136" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="350" font-weight="700" text-anchor="middle">
+    <text x="310" y="422" fill="#ff3d4f">8</text>
+    <text x="720" y="422" fill="#68ed84">8</text>
+    <text x="1130" y="422" fill="#557bff">8</text>
+  </g>
+  <g fill="#e8e8e9">
+    <circle cx="515" cy="402" r="15"/>
+    <circle cx="925" cy="402" r="15"/>
+  </g>
+  <g stroke-width="3">
+    <path d="M64 468H480" stroke="#ff3d4f"/>
+    <path d="M512 468H928" stroke="#68ed84"/>
+    <path d="M960 468H1376" stroke="#557bff"/>
+  </g>
+  <g fill="#e8e8e9" font-family="monospace" font-size="20" letter-spacing="2">
+    <text x="64" y="516">00—07 / RED</text>
+    <text x="512" y="516">08—15 / GREEN</text>
+    <text x="960" y="516">16—23 / BLUE</text>
+  </g>
+  <text x="64" y="565" fill="#9a9a9d" font-family="monospace" font-size="16" letter-spacing="2">THE IMAGE REMAINS. THE ARRIVAL ENDS.</text>
+</svg>

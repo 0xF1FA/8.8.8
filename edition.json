@@ -1,0 +1,20 @@
+{
+  "schema": "8.8.8/edition/1",
+  "edition": "001",
+  "title": "8 / 8 / 8",
+  "repository": "0xF1FA/8.8.8",
+  "branch": "main",
+  "epoch": "2026-12-02T01:00:00Z",
+  "timezone": "America/Chicago",
+  "first_mark_local": "2026-12-01T19:00:00-06:00",
+  "recurring_start_local": "2026-12-01T20:00:00-06:00",
+  "slot_seconds": 3600,
+  "channel_cycle": ["red", "green", "blue"],
+  "slots_per_channel": 8,
+  "canvas_reset": false,
+  "artist_context": "current canvas, assigned channel, charter, action schema",
+  "artist_context_isolation": "fresh invocation without conversation history; shared tool environment is not a security sandbox",
+  "founding_mark": "operator-authored in slot 0",
+  "scheduler": "ChatGPT Automations",
+  "charter_version": "1.0.0"
+}

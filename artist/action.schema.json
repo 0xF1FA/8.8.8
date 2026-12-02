@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/0xF1FA/8.8.8/blob/main/artist/action.schema.json",
+  "title": "One arrival",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {"action": {"const": "pass"}},
+      "required": ["action"],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {"const": "stroke"},
+        "path": {
+          "type": "array", "minItems": 1, "maxItems": 8,
+          "items": {"type": "array", "minItems": 2, "maxItems": 2,
+            "items": {"type": "number", "minimum": 0, "maximum": 1}}
+        },
+        "width_pixels": {"type": "integer", "minimum": 1, "maximum": 64},
+        "target": {"type": "integer", "minimum": 0, "maximum": 255},
+        "opacity": {"type": "number", "exclusiveMinimum": 0, "maximum": 1}
+      },
+      "required": ["action", "path", "width_pixels", "target", "opacity"],
+      "additionalProperties": false
+    }
+  ]
+}
