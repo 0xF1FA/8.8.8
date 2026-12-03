@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.92,
+    "path": [
+      [
+        0.784,
+        0.221
+      ],
+      [
+        0.766,
+        0.226
+      ],
+      [
+        0.757,
+        0.242
+      ],
+      [
+        0.762,
+        0.257
+      ],
+      [
+        0.778,
+        0.266
+      ],
+      [
+        0.771,
+        0.251
+      ],
+      [
+        0.772,
+        0.235
+      ],
+      [
+        0.784,
+        0.221
+      ]
+    ],
+    "target": 192,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "32be1f01d7bb1b8cbfcb67f6bb4a3a99a23da12836b1b25074feaef2ba30ed29",
+  "base_revision": "3e0d89e23f0437f2f46bbbc98404310d17425a28f2f8bfd58e07981ad4b33784",
+  "before_pixel_sha256": "6134209af441c9a91f33f0eee1e97469ffd3ff67a99aa32d89984b81bb471770",
+  "changed_pixels": 361,
+  "channel": "blue",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 1,
+  "deadline": "2026-12-03T21:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 361,
+  "observed_at": "2026-12-03T20:03:40.472147Z",
+  "provenance": "ChatGPT Automations 8.8.8 hourly artist; scheduled occurrence 2026-12-03T20:06:00Z; actual launch 2026-12-03T20:01:21.801108Z; fresh visual artist /root/image_maker (fork_turns=none)",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "7e30578f2886025b9b6fc8764c879d90e09b5b8e18d1183c1b47dfb98881ce11",
+  "scheduled_for": "2026-12-03T20:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 43,
+  "slot_in_cycle": 19,
+  "status": "stroke"
+}
