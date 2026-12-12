@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.87,
+    "path": [
+      [
+        0.864,
+        0.051
+      ],
+      [
+        0.889,
+        0.055
+      ],
+      [
+        0.902,
+        0.073
+      ],
+      [
+        0.928,
+        0.047
+      ],
+      [
+        0.957,
+        0.037
+      ],
+      [
+        0.931,
+        0.063
+      ],
+      [
+        0.902,
+        0.073
+      ],
+      [
+        0.864,
+        0.051
+      ]
+    ],
+    "target": 235,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "40973e83b466cd9a52b4ab1b0abe5225eb4929457f19fb2d845b8492c2547c3c",
+  "base_revision": "895d3e6e8adb8a562935880aeb698b643939360493fce0dcb9d6cd8c81b8d757",
+  "before_pixel_sha256": "8d63df88cd6901832e4ccea1c9ae9a29ffd3ef4f1b1d786b5b99398aa94f7470",
+  "changed_pixels": 668,
+  "channel": "blue",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 10,
+  "deadline": "2026-12-12T20:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 668,
+  "observed_at": "2026-12-12T19:12:03.000000Z",
+  "provenance": "ChatGPT Automations; scheduled 2026-12-12T19:06:00Z; launched 2026-12-12T19:09:51.153925Z; isolated visual artist /root/artist_ruvke (fork_turns=none)",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "96deef83d3f56eedbbfb5d3c77ed0614a20b73a05b0de9fe7b67c031f5fa22c4",
+  "scheduled_for": "2026-12-12T19:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 258,
+  "slot_in_cycle": 18,
+  "status": "stroke"
+}
