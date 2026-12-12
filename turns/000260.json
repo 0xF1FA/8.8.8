@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.82,
+    "path": [
+      [
+        0.298,
+        0.087
+      ],
+      [
+        0.263,
+        0.077
+      ],
+      [
+        0.234,
+        0.047
+      ],
+      [
+        0.268,
+        0.057
+      ],
+      [
+        0.298,
+        0.087
+      ],
+      [
+        0.302,
+        0.063
+      ],
+      [
+        0.332,
+        0.042
+      ],
+      [
+        0.298,
+        0.087
+      ]
+    ],
+    "target": 238,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "bc50add936fdf4571acbbf2e1f1d3208001905c4813bc44c9789dd5dff7c7be2",
+  "base_revision": "d471773dc182a02eb7d24f536c3af672247586d18daa2ebbb7933980aecced00",
+  "before_pixel_sha256": "40973e83b466cd9a52b4ab1b0abe5225eb4929457f19fb2d845b8492c2547c3c",
+  "changed_pixels": 816,
+  "channel": "blue",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 10,
+  "deadline": "2026-12-12T22:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 816,
+  "observed_at": "2026-12-12T21:07:56.000000Z",
+  "provenance": "ChatGPT Automations; scheduled 2026-12-12T21:06:00Z; launched 2026-12-12T21:05:48.581553Z; isolated visual artist /root/artist_pivra (fork_turns=none)",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "4b8c3209ee34639e275b315dc17fc81ebad5820cd48daca5f9fb5b05d2a2a56e",
+  "scheduled_for": "2026-12-12T21:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 260,
+  "slot_in_cycle": 20,
+  "status": "stroke"
+}
