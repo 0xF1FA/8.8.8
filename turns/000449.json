@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.94,
+    "path": [
+      [
+        0.302,
+        0.375
+      ],
+      [
+        0.272,
+        0.391
+      ],
+      [
+        0.25,
+        0.425
+      ],
+      [
+        0.275,
+        0.414
+      ],
+      [
+        0.302,
+        0.375
+      ],
+      [
+        0.279,
+        0.368
+      ],
+      [
+        0.257,
+        0.377
+      ],
+      [
+        0.272,
+        0.391
+      ]
+    ],
+    "target": 246,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "487bcf608960e10289104e01c4a5329f06cce5166963ec5a3102ec521d1b00bd",
+  "base_revision": "a3078aa71813f31f1e24516c2520a800cd204ff05421255454011f12db0e1926",
+  "before_pixel_sha256": "48064a6f0788976320976833a2d5a620098727b930bc2a45f817fb5e67366b27",
+  "changed_pixels": 649,
+  "channel": "blue",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 18,
+  "deadline": "2026-12-20T19:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 649,
+  "observed_at": "2026-12-20T18:10:35.000000Z",
+  "provenance": "ChatGPT scheduled controller; fresh child /root/artist_glass",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "1bff6c67f37062f4c0fc29af2c5b770bab96526e5566d1cb6bdff3931d5e87ba",
+  "scheduled_for": "2026-12-20T18:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 449,
+  "slot_in_cycle": 17,
+  "status": "stroke"
+}
