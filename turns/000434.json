@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 1,
+    "path": [
+      [
+        0.573,
+        0.699
+      ],
+      [
+        0.595,
+        0.674
+      ],
+      [
+        0.598,
+        0.648
+      ],
+      [
+        0.58,
+        0.661
+      ],
+      [
+        0.57,
+        0.684
+      ],
+      [
+        0.573,
+        0.699
+      ],
+      [
+        0.549,
+        0.673
+      ],
+      [
+        0.541,
+        0.652
+      ]
+    ],
+    "target": 238,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "e79bb8772a79c10511fd95f71ed1cf5760a85003619c0e9799d8100e613e8fb2",
+  "base_revision": "e8971385a8298c367de220b6d774e6c637375bf116672bcd46fb7b3c459ae087",
+  "before_pixel_sha256": "de878b325c2fede18f4ab150216d4360837c68129ba656d9bdacadff7bdebcbb",
+  "changed_pixels": 540,
+  "channel": "red",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 18,
+  "deadline": "2026-12-20T04:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 540,
+  "observed_at": "2026-12-20T03:12:45.000000Z",
+  "provenance": "ChatGPT Automations; scheduled 2026-12-20T03:06:00Z; recorded launch 2026-12-20T03:10:49Z; isolated visual artist /root/artist_felmo (fork_turns=none)",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "ecd006f9da664fdad9f3649d009efce425dca45965987b82cf1fe6c1e0203efb",
+  "scheduled_for": "2026-12-20T03:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 434,
+  "slot_in_cycle": 2,
+  "status": "stroke"
+}
