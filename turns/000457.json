@@ -1,0 +1,57 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.92,
+    "path": [
+      [
+        0.546,
+        0.776
+      ],
+      [
+        0.559,
+        0.758
+      ],
+      [
+        0.584,
+        0.751
+      ],
+      [
+        0.611,
+        0.73
+      ],
+      [
+        0.597,
+        0.753
+      ],
+      [
+        0.57,
+        0.768
+      ],
+      [
+        0.546,
+        0.776
+      ]
+    ],
+    "target": 216,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "9077bd8844091d2d790bb7450c43f3aa89eed62083a84870254b9bb74f883953",
+  "base_revision": "1ca6faec5eb75bb934b67607cc20cd39a5814751de5edda5bbd12d5fe0eb883f",
+  "before_pixel_sha256": "707971f088117d697cbd912d29bc449a967214e5e011a236558fe521a69c1080",
+  "changed_pixels": 493,
+  "channel": "red",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 19,
+  "deadline": "2026-12-21T03:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 493,
+  "observed_at": "2026-12-21T02:08:00.000000Z",
+  "provenance": "ChatGPT scheduled controller; fresh child /root/artist_middfy",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "2174f635bcbcecb1a3a93f98adc63cb64d1a750ad93ab92fd0364e95cb2bc83d",
+  "scheduled_for": "2026-12-21T02:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 457,
+  "slot_in_cycle": 1,
+  "status": "stroke"
+}
