@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.94,
+    "path": [
+      [
+        0.854,
+        0.487
+      ],
+      [
+        0.82,
+        0.455
+      ],
+      [
+        0.792,
+        0.451
+      ],
+      [
+        0.812,
+        0.469
+      ],
+      [
+        0.854,
+        0.487
+      ],
+      [
+        0.887,
+        0.473
+      ],
+      [
+        0.926,
+        0.472
+      ],
+      [
+        0.892,
+        0.486
+      ]
+    ],
+    "target": 192,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "e654350d37ea44c51cee62b1c8ddcfe656368e9cf2a2d78b723f3dda0b31e858",
+  "base_revision": "51639177582cf0a06afd52627d0b28d90529d53484c185ae2a60ba6a029bc842",
+  "before_pixel_sha256": "8100bf92cc5ef87e1fdd2034db1685df8e730e77b6882c73677187f5bcbf352e",
+  "changed_pixels": 755,
+  "channel": "green",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 19,
+  "deadline": "2026-12-21T14:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 755,
+  "observed_at": "2026-12-21T13:05:44.000000Z",
+  "provenance": "Scheduled ChatGPT controller; fresh visual artist /root/artist_zxyrv",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "fa5018b3b78afc019c209e57becb9b74963cabc37255976b2b907d3c91183929",
+  "scheduled_for": "2026-12-21T13:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 468,
+  "slot_in_cycle": 12,
+  "status": "stroke"
+}
