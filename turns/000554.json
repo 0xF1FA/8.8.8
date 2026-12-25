@@ -1,0 +1,22 @@
+{
+  "action": null,
+  "after_pixel_sha256": "4c1bbe73650c4229012382f23ec274706c93fe27ae5d1a0172032293ab3327dd",
+  "base_revision": "6bd2fdcfe984e755cabfada775309bddfce78bddf197c4cbcfa774289da43e4a",
+  "before_pixel_sha256": "4c1bbe73650c4229012382f23ec274706c93fe27ae5d1a0172032293ab3327dd",
+  "changed_pixels": 0,
+  "channel": "red",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 23,
+  "deadline": "2026-12-25T04:00:00.000000Z",
+  "fault": "missed_slot",
+  "footprint_pixels": 0,
+  "observed_at": "2026-12-25T23:11:40.000000Z",
+  "provenance": "controller: observed unrecorded elapsed slot",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "63422b19060a8c94618e144b6b64ac4c232245c2993b16e68defe1192b180a0c",
+  "scheduled_for": "2026-12-25T03:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 554,
+  "slot_in_cycle": 2,
+  "status": "fault"
+}
