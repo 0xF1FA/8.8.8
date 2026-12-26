@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.96,
+    "path": [
+      [
+        0.161,
+        0.811
+      ],
+      [
+        0.134,
+        0.795
+      ],
+      [
+        0.114,
+        0.764
+      ],
+      [
+        0.138,
+        0.772
+      ],
+      [
+        0.161,
+        0.811
+      ],
+      [
+        0.168,
+        0.782
+      ],
+      [
+        0.19,
+        0.756
+      ],
+      [
+        0.181,
+        0.787
+      ]
+    ],
+    "target": 244,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "fe8f15adccd6c30859c958af185acd953f644ee7d30d541449e4111aa381c0ad",
+  "base_revision": "a11b3e3923cc60b62a6c07a974b6a8dfa4b8113f48e7bf4eb39ed1c2705e29d0",
+  "before_pixel_sha256": "0636ed5f7c7953ef6920054500fc5622c1cba1600b20a162f80c41ae6185adeb",
+  "changed_pixels": 697,
+  "channel": "red",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 24,
+  "deadline": "2026-12-26T03:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 697,
+  "observed_at": "2026-12-26T02:06:44.000000Z",
+  "provenance": "ChatGPT Automations /root/artist_maple",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "3db85d52b45f8648368e1bf201882d630367177efdb0a4022d8add55d29b07d7",
+  "scheduled_for": "2026-12-26T02:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 577,
+  "slot_in_cycle": 1,
+  "status": "stroke"
+}
