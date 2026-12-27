@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.92,
+    "path": [
+      [
+        0.305,
+        0.089
+      ],
+      [
+        0.319,
+        0.054
+      ],
+      [
+        0.347,
+        0.032
+      ],
+      [
+        0.331,
+        0.067
+      ],
+      [
+        0.305,
+        0.089
+      ],
+      [
+        0.282,
+        0.073
+      ],
+      [
+        0.265,
+        0.044
+      ],
+      [
+        0.292,
+        0.065
+      ]
+    ],
+    "target": 235,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "9df6120261bc12a0442b446604021e9fb72dc301eb82265ff5e2339f68bf6c33",
+  "base_revision": "ac703d487b0c2886b3a2e6d1020489326d07f2e998b79d75347fcdc54b36f8f8",
+  "before_pixel_sha256": "ba8f254a8046cae2583ab3427e2cd1bb50cf41421f80cb18cba387e825c489b7",
+  "changed_pixels": 728,
+  "channel": "green",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 25,
+  "deadline": "2026-12-27T12:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 728,
+  "observed_at": "2026-12-27T11:11:48.000000Z",
+  "provenance": "ChatGPT Automations; /root/artist_zzr0yz",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "9fd33a1a96c026530a7fc3948153e7de736a45dce99a5cfca83dbad7ec3a72a1",
+  "scheduled_for": "2026-12-27T11:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 610,
+  "slot_in_cycle": 10,
+  "status": "stroke"
+}
