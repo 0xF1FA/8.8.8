@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.96,
+    "path": [
+      [
+        0.705,
+        0.228
+      ],
+      [
+        0.686,
+        0.198
+      ],
+      [
+        0.692,
+        0.157
+      ],
+      [
+        0.708,
+        0.183
+      ],
+      [
+        0.705,
+        0.228
+      ],
+      [
+        0.747,
+        0.192
+      ],
+      [
+        0.775,
+        0.184
+      ],
+      [
+        0.751,
+        0.209
+      ]
+    ],
+    "target": 248,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "1aad3f6bf04b5c9f2cbfaf5c508f570e71bd2c92de14e1421c6c714a6f7eb7d0",
+  "base_revision": "db600103a1b0251dbd5df4e3cd0d654e20c6d95d221194cb20d345e4e82927ed",
+  "before_pixel_sha256": "8a63814edc3a4ba2260f6ca80439c777ab07240974665fd87e85e247686e1ca5",
+  "changed_pixels": 816,
+  "channel": "blue",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 25,
+  "deadline": "2026-12-28T01:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 816,
+  "observed_at": "2026-12-28T00:08:43.000000Z",
+  "provenance": "ChatGPT scheduled controller; child /root/artist_vs8f2",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "f29b11a032f3a72f18cee0d074a1c0a065d1677f3de5f3fa9f90960e96a5e5c2",
+  "scheduled_for": "2026-12-28T00:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 623,
+  "slot_in_cycle": 23,
+  "status": "stroke"
+}
