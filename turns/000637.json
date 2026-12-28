@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.9,
+    "path": [
+      [
+        0.573,
+        0.699
+      ],
+      [
+        0.552,
+        0.663
+      ],
+      [
+        0.554,
+        0.634
+      ],
+      [
+        0.572,
+        0.654
+      ],
+      [
+        0.573,
+        0.699
+      ],
+      [
+        0.591,
+        0.671
+      ],
+      [
+        0.609,
+        0.663
+      ],
+      [
+        0.596,
+        0.687
+      ]
+    ],
+    "target": 242,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "dc9c2c144c8479eae0efecf57bf50f56c1ece4ffc0e48350668f7f0e4f71b6fb",
+  "base_revision": "98028fd70380b7bec322f0ac8554332dfe5c4e8d3ff55d9c4dd58a1618b87598",
+  "before_pixel_sha256": "d2a5193a9ce44adf3921e13b04f95bc2b17319f7d5a5030dcc6bca7db33f7925",
+  "changed_pixels": 656,
+  "channel": "green",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 26,
+  "deadline": "2026-12-28T15:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 656,
+  "observed_at": "2026-12-28T14:10:38.000000Z",
+  "provenance": "ChatGPT scheduled controller; /root/artist_wubketprjl",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "770204adfb9f7a007b6b9dabbb19339ab068c3a6aef79eed958a16b43057856e",
+  "scheduled_for": "2026-12-28T14:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 637,
+  "slot_in_cycle": 13,
+  "status": "stroke"
+}
