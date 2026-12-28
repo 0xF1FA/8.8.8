@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.93,
+    "path": [
+      [
+        0.519,
+        0.411
+      ],
+      [
+        0.541,
+        0.392
+      ],
+      [
+        0.584,
+        0.385
+      ],
+      [
+        0.558,
+        0.352
+      ],
+      [
+        0.573,
+        0.31
+      ],
+      [
+        0.597,
+        0.344
+      ],
+      [
+        0.584,
+        0.385
+      ],
+      [
+        0.612,
+        0.369
+      ]
+    ],
+    "target": 232,
+    "width_pixels": 3
+  },
+  "after_pixel_sha256": "d2a5193a9ce44adf3921e13b04f95bc2b17319f7d5a5030dcc6bca7db33f7925",
+  "base_revision": "1bf5965df15077cca1356f7829997cdd1fb73c24b2f2c929d6e98562a6181d91",
+  "before_pixel_sha256": "d746323f40f7ce42bc384ea158d8d6d7bb3858dac16fd0f1cdaff0e4c1c79fff",
+  "changed_pixels": 1109,
+  "channel": "green",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 26,
+  "deadline": "2026-12-28T14:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 1109,
+  "observed_at": "2026-12-28T13:05:19.000000Z",
+  "provenance": "ChatGPT scheduled controller; /root/artist_cedar636x",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "98028fd70380b7bec322f0ac8554332dfe5c4e8d3ff55d9c4dd58a1618b87598",
+  "scheduled_for": "2026-12-28T13:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 636,
+  "slot_in_cycle": 12,
+  "status": "stroke"
+}
