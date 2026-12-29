@@ -1,0 +1,61 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 0.91,
+    "path": [
+      [
+        0.456,
+        0.453
+      ],
+      [
+        0.383,
+        0.443
+      ],
+      [
+        0.305,
+        0.372
+      ],
+      [
+        0.258,
+        0.365
+      ],
+      [
+        0.213,
+        0.317
+      ],
+      [
+        0.263,
+        0.333
+      ],
+      [
+        0.305,
+        0.372
+      ],
+      [
+        0.289,
+        0.304
+      ]
+    ],
+    "target": 250,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "1b9d4ff8b053bcf6195610a68466f84ae5c37cd8673f09277f0d554b57e755c0",
+  "base_revision": "7c56ff330dbf51e351b26cb9c11ac285e9ceb974a2f398e083b2d54e40b1e360",
+  "before_pixel_sha256": "c870c5003033c8eb717d8dc37f185d69fdd4470ef1bda6aa3e2849d94de56551",
+  "changed_pixels": 1416,
+  "channel": "red",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 27,
+  "deadline": "2026-12-29T08:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 1416,
+  "observed_at": "2026-12-29T07:07:15.000000Z",
+  "provenance": "8.8.8 hourly artist controller; /root/artist_vz9ju",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "6c76cd82bfe3c91e1177d4e3a49c80d5eb3a1b6c02b8dcaa24bc7cc60ce315a2",
+  "scheduled_for": "2026-12-29T07:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 654,
+  "slot_in_cycle": 6,
+  "status": "stroke"
+}
