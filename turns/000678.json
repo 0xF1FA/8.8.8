@@ -1,0 +1,57 @@
+{
+  "action": {
+    "action": "stroke",
+    "opacity": 1,
+    "path": [
+      [
+        0.211,
+        0.249
+      ],
+      [
+        0.175,
+        0.255
+      ],
+      [
+        0.107,
+        0.219
+      ],
+      [
+        0.151,
+        0.269
+      ],
+      [
+        0.21,
+        0.249
+      ],
+      [
+        0.185,
+        0.287
+      ],
+      [
+        0.162,
+        0.331
+      ]
+    ],
+    "target": 255,
+    "width_pixels": 2
+  },
+  "after_pixel_sha256": "c1bc96cc1685dcccbb142db30bb7526cc8ddb7647bee47b857cbcedbe4fb7f2f",
+  "base_revision": "1d25b271cccbb729ae41f08a3929a436107236c43db29e36d1c6b2f4fe997a35",
+  "before_pixel_sha256": "c46abc65d0d8908974eecfc8dacc9517dfdaf131bca7f029a87f0c438f470c51",
+  "changed_pixels": 992,
+  "channel": "red",
+  "charter": "8.8.8/charter/v1",
+  "cycle": 28,
+  "deadline": "2026-12-30T08:00:00.000000Z",
+  "fault": null,
+  "footprint_pixels": 992,
+  "observed_at": "2026-12-30T07:08:05.000000Z",
+  "provenance": "ChatGPT Automations / 8.8.8 hourly artist / /root/artist_silverrush",
+  "renderer": "integer-grid-4x4-v1",
+  "result_revision": "9de0b8e380038cbe2be1dd308ef77c83b3ef44e3f1ecc92cee734c684d019514",
+  "scheduled_for": "2026-12-30T07:00:00.000000Z",
+  "schema": "8.8.8/turn/v1",
+  "slot": 678,
+  "slot_in_cycle": 6,
+  "status": "stroke"
+}
